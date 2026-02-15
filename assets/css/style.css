@@ -1,0 +1,158 @@
+:root {
+    --bg1: #0a0f1f;
+    --bg2: #111a2e;
+    --accent: #00c3ff;
+    --glass: rgba(255, 255, 255, 0.06);
+    --border: rgba(255, 255, 255, 0.15);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, var(--bg1), var(--bg2));
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+}
+
+
+.showcase-wrapper {
+    padding: 50px 0;
+}
+
+
+.filter-box {
+    background: var(--glass);
+    backdrop-filter: blur(15px);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+.brand-logo img {
+    height: 60px;
+}
+
+.filter-buttons button {
+    background: transparent;
+    border: 1px solid var(--accent);
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 30px;
+    margin: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.filter-buttons button:hover,
+.filter-buttons button.active {
+    background: var(--accent);
+    color: #000;
+}
+
+
+.gallery-section {
+    margin-top: 60px;
+}
+
+
+.image-card {
+    background: #000;
+    border-radius: 18px;
+    padding: 15px;
+    overflow: hidden;
+    transition: 0.4s ease;
+}
+
+.image-card img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    transition: 0.5s ease;
+}
+
+.image-card:hover img {
+    transform: scale(1.05);
+}
+
+.image-card:hover {
+    box-shadow: 0 0 25px rgba(0, 195, 255, 0.5);
+}
+
+
+.gallery-item {
+    display: none;
+}
+
+.gallery-item.logo {
+    display: block;
+}
+
+/* ===== Footer Start ===== */
+.astro-footer {
+    margin-top: 80px;
+    padding: 35px 0;
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+}
+
+.footer-content p {
+    margin: 10px 0;
+    font-size: 15px;
+    color: #ccc;
+}
+
+.brand-name {
+    color: var(--accent);
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+
+.visit-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+    animation: zoomPulse 2s ease-in-out infinite;
+    transition: 0.3s ease;
+}
+
+
+@keyframes zoomPulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.08);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.visit-icon {
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+.visit-link:hover {
+    color: var(--accent);
+}
+
+.visit-link:hover .visit-icon {
+    transform: translateX(5px);
+}
+
+/* ===== Footer End ===== */

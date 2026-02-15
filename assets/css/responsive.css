@@ -1,0 +1,33 @@
+@media (max-width: 992px) {
+    .filter-box {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .filter-buttons button {
+        padding: 6px 14px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 320px) {
+    .filter-buttons button {
+        font-size: 12px;
+        padding: 5px 10px;
+    }
+}
+
+@media (max-width: 576px) {
+    .footer-content p {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 320px) {
+    .footer-content p {
+        font-size: 12px;
+    }
+}
